@@ -3,15 +3,35 @@
   "slug": "marina-tsalina-muenchen",
   "name": "Beauty Studio Marina Tsalina",
   "city": "München",
-  "district": "Au-Haidhausen",
-  "niche": "Nails",
-  "tagline": "Maniküre und Pediküre mit Shellac – gepflegte Hände für Wochen.",
+  "district": "München Au-Haidhausen",
+  "niche": "Lashes · Brows · Nails",
+  "tagline": "Wimpernverlängerung von Klassik bis Mega-Volumen, Brow Lifting, Maniküre und 4-Hand-Service – alles in einem Studio.",
   "rating": "4.9",
   "reviews": "90+",
   "address": "Rosenheimer Straße 83, 81667 München",
-  "c1": "#e3b5bf",
-  "c2": "#8c3d55",
+  "c1": "#3a3330",
+  "c2": "#a8823c",
   "services": [
+   [
+    "Wimpern 1:1 Klassik – Neuanlage",
+    "85 €"
+   ],
+   [
+    "2D Volumen – Neuanlage / Auffüllen",
+    "95 € / 80 €"
+   ],
+   [
+    "3D Volumen – Neuanlage / Auffüllen",
+    "105 € / 90 €"
+   ],
+   [
+    "Mega Volumen 4–7D – Neuanlage / Auffüllen",
+    "115 € / 100 €"
+   ],
+   [
+    "Wimpernlifting · Augenbrauen Lifting & Färben",
+    "auf Anfrage"
+   ],
    [
     "Maniküre mit Shellac",
     "55 €"
@@ -21,7 +41,11 @@
     "65 €"
    ],
    [
-    "Nageldesign",
+    "4-Hand-Service",
+    "auf Anfrage"
+   ],
+   [
+    "Waxing & Sugaring · Massage",
     "auf Anfrage"
    ]
   ]
