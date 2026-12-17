@@ -1,0 +1,17 @@
+[
+ {"slug":"krasota-hamburg","name":"Krasota.Hamburg","city":"Hamburg","district":"Hamburg-Mitte",
+  "niche":"Wimpern","tagline":"Wimpernverlängerung 1:1 und Volumen von Olga Grell – natürlich, langlebig, präzise.",
+  "rating":"5.0","reviews":"1.500+","address":"Zeughausmarkt 21, 20459 Hamburg",
+  "c1":"#c9a28f","c2":"#6e4a3d",
+  "services":[["Wimpernverlängerung 1:1 – Neuanlage","ab 80 €"],["Auffüllen bis 14 Tage","ab 50 €"],["Express Party-Wimpern","ab 25 €"]]},
+ {"slug":"marina-tsalina-muenchen","name":"Beauty Studio Marina Tsalina","city":"München","district":"Au-Haidhausen",
+  "niche":"Nails","tagline":"Maniküre und Pediküre mit Shellac – gepflegte Hände für Wochen.",
+  "rating":"4.9","reviews":"90+","address":"Rosenheimer Straße 83, 81667 München",
+  "c1":"#e3b5bf","c2":"#8c3d55",
+  "services":[["Maniküre mit Shellac","55 €"],["Pediküre mit Shellac","65 €"],["Nageldesign","auf Anfrage"]]},
+ {"slug":"jenya-pestova-berlin","name":"Jenya Pestova · Art on Nails","city":"Berlin","district":"Berlin-Pankow",
+  "niche":"Nail Art","tagline":"Nail Art mit Charakter – Maniküre, Shellac und individuelles Design.",
+  "rating":"5.0","reviews":"50+","address":"Danziger Straße 211, Berlin-Pankow",
+  "c1":"#b7a6d9","c2":"#4b3a7a",
+  "services":[["Russische Maniküre","Preis eintragen"],["Shellac","Preis eintragen"],["Nail Art Design","Preis eintragen"]]}
+]
