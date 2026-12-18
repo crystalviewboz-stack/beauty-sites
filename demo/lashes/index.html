@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nova Lash Atelier – Hamburg (Beispiel-Design)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#c9a45c;--bg:#0f0d0c;--txt:#efe6d8;--mut:#9b8f80}
+body{background:var(--bg);color:var(--txt);font-family:Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:40px 26px 60px;text-align:center;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,13,12,.1) 0%,rgba(15,13,12,.4) 45%,var(--bg) 100%)}
+.hero>*{position:relative;z-index:1}
+.top{position:absolute;top:26px;left:0;right:0;z-index:2;font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:400;font-size:46px;line-height:1.05;letter-spacing:.01em}
+h1 i{color:var(--gold)}
+.line{width:60px;height:1px;background:var(--gold);margin:22px auto}
+.lead{font-size:17px;line-height:1.6;color:#d8cdbd;font-style:italic}
+.gbtn{display:inline-block;margin-top:28px;border:1px solid var(--gold);color:var(--gold);padding:16px 34px;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.25em;text-transform:uppercase}
+section{padding:60px 26px;max-width:640px;margin:auto}
+.eyebrow{font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);text-align:center}
+h2{font-weight:400;font-size:32px;text-align:center;margin:10px 0 34px}
+.price{display:flex;align-items:baseline;gap:10px;padding:14px 0;font-size:17px}
+.price .dots{flex:1;border-bottom:1px dotted #4a423b;transform:translateY(-4px)}
+.price small{display:block;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:12px;color:var(--mut);margin-top:3px}
+.price b{font-weight:400;color:var(--gold)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;filter:saturate(.9)}
+.quote{text-align:center;font-size:22px;line-height:1.5;font-style:italic}
+.quote small{display:block;margin-top:16px;font-style:normal;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--mut);text-transform:uppercase}
+.info{text-align:center;line-height:1.9;color:#d8cdbd;font-size:16px}
+footer{text-align:center;padding:30px;font-family:-apple-system,Helvetica,Arial,sans-serif;font-size:11px;color:#6b6157;letter-spacing:.1em}
+</style>
+</head>
+<body>
+<div class="hero">
+  <img src="../img/l_hero.jpg" alt="">
+  <div class="top">Nova · Lash Atelier</div>
+  <h1>Ein Blick,<br>der <i>bleibt</i>.</h1>
+  <div class="line"></div>
+  <p class="lead">Wimpernverlängerung, Lifting und Brow Styling in Hamburg-Eppendorf. Nur nach Termin.</p>
+  <div><a class="gbtn" href="#termin">Termin anfragen</a></div>
+</div>
+<section>
+  <div class="eyebrow">Preisliste</div>
+  <h2>Behandlungen</h2>
+  <div class="price"><div>Klassik 1:1<small>Neuanlage · ca. 2 Std.</small></div><span class="dots"></span><b>80 €</b></div>
+  <div class="price"><div>Volumen 2D–3D<small>Neuanlage · ca. 2,5 Std.</small></div><span class="dots"></span><b>95 €</b></div>
+  <div class="price"><div>Auffüllen<small>bis 3 Wochen</small></div><span class="dots"></span><b>55 €</b></div>
+  <div class="price"><div>Wimpernlifting<small>inkl. Färben</small></div><span class="dots"></span><b>55 €</b></div>
+  <div class="price"><div>Brow Lifting<small>inkl. Form &amp; Farbe</small></div><span class="dots"></span><b>45 €</b></div>
+</section>
+<section>
+  <div class="duo"><img src="../img/l1.jpg" alt=""><img src="../img/l2.jpg" alt=""></div>
+</section>
+<section>
+  <p class="quote">„Seit zwei Jahren komme ich jeden Monat – natürlicher sahen meine Wimpern nie aus.“<small>Beispiel-Bewertung</small></p>
+</section>
+<section id="termin">
+  <div class="eyebrow">Kontakt</div>
+  <h2>Besuchen Sie uns</h2>
+  <p class="info">Musterweg 5 · 20249 Hamburg<br>Di–Sa · 10–20 Uhr<br>Deutsch · Русский · Українська</p>
+  <p style="text-align:center"><a class="gbtn" href="#">Online buchen</a></p>
+</section>
+<footer>BEISPIEL-DESIGN · FIKTIVES STUDIO</footer>
+</body>
+</html>
